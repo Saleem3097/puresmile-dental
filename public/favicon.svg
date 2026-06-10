@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+
+  <!-- Tooth -->
+  <path d="M50 10
+    C35 10 25 20 25 35
+    C25 45 30 55 35 65
+    C40 75 40 90 50 90
+    C60 90 60 75 65 65
+    C70 55 75 45 75 35
+    C75 20 65 10 50 10 Z" fill="#C9A84C"></path>
+
+  <!-- Sparkle -->
+  <polygon points="75,15 78,22 85,25 78,28 75,35 72,28 65,25 72,22" fill="white"></polygon>
+
+</svg>
